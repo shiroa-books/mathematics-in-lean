@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "7.1. Defining structures")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 7.1. Defining structures
 
 In the broadest sense of the term, a _structure_ is a specification of a collection of data, possibly with constraints that the data is required to satisfy. An _instance_ of the structure is a particular bundle of data satisfying the constraints. For example, we can specify that a point is a tuple of three real numbers:
 
@@ -90,7 +91,7 @@ theorem add_x (a b : Point) : (a.add b).x = a.x + b.x :=
   rfl
 ```
 
-It is also possible to define functions on structures using pattern matching, in a manner similar to the way we defined recursive functions in #cross-link("/chapters/c05-elementary-number-theory/s02-induction-and-recursion.typ")[section induction and recursion]. The definitions `addAlt` and `addAlt'` below are essentially the same; the only difference is that we use anonymous constructor notation in the second.
+It is also possible to define functions on structures using pattern matching, in a manner similar to the way we defined recursive functions in #cross-link("/chapters/c05-elementary-number-theory.typ")[section induction and recursion]. The definitions `addAlt` and `addAlt'` below are essentially the same; the only difference is that we use anonymous constructor notation in the second.
 
 ```lean
 def addAlt : Point → Point → Point

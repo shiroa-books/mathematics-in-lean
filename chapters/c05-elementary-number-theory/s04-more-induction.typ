@@ -1,7 +1,8 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "5.4. More Induction")
+#import "/book.typ": cross-link, lean-output, example-file, callout
 
-In #cross-link("/chapters/c05-elementary-number-theory/s02-induction-and-recursion.typ")[section induction and recursion], we saw how to define the factorial function by recursion on the natural numbers.
+= 5.4. More Induction
+
+In #cross-link("/chapters/c05-elementary-number-theory.typ")[section induction and recursion], we saw how to define the factorial function by recursion on the natural numbers.
 
 ```lean
 def fac : ℕ → ℕ

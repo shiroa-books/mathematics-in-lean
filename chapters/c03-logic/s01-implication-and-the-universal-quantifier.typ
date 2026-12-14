@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "3.1. Implication and the Universal Quantifier")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 3.1. Implication and the Universal Quantifier
 
 Consider the statement after the `#check`:
 
@@ -128,7 +129,7 @@ theorem fnUb_add {f g : α → R} {a b : R} (hfa : FnUb' f a) (hgb : FnUb' g b) 
     FnUb' (fun x ↦ f x + g x) (a + b) := fun x ↦ add_le_add (hfa x) (hgb x)
 ```
 
-You have already seen square brackets like these in Section #cross-link("/chapters/c02-basics/s02-proving-identities-in-algebraic-structures.typ")[proving identities in algebraic structures], though we still haven't explained what they mean. For concreteness, we will stick to the real numbers for most of our examples, but it is worth knowing that Mathlib contains definitions and theorems that work at a high level of generality.
+You have already seen square brackets like these in Section #cross-link("/chapters/c02-basics.typ")[proving identities in algebraic structures], though we still haven't explained what they mean. For concreteness, we will stick to the real numbers for most of our examples, but it is worth knowing that Mathlib contains definitions and theorems that work at a high level of generality.
 
 For another example of a hidden universal quantifier, Mathlib defines a predicate `Monotone`, which says that a function is nondecreasing in its arguments:
 

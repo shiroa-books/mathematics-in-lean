@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "8.2. Morphisms")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 8.2. Morphisms
 
 So far in this chapter, we discussed how to create a hierarchy of mathematical structures. But defining structures is not really completed until we have morphisms. There are two main approaches here. The most obvious one is to define a predicate on functions.
 

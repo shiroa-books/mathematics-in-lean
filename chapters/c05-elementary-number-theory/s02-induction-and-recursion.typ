@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "5.2. Induction and Recursion")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 5.2. Induction and Recursion
 
 The set of natural numbers $NN = \{ 0, 1, 2, dots.h \}$ is not only fundamentally important in its own right, but also plays a central role in the construction of new mathematical objects. Lean's foundation allows us to declare _inductive types_, which are types generated inductively by a given list of _constructors_. In Lean, the natural numbers are declared as follows.
 

@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "10.2. Subspaces and quotients")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 10.2. Subspaces and quotients
 
 = Subspaces <subspaces>
 
@@ -19,7 +20,7 @@ example (U : Submodule K V) {x : V} (hx : x ∈ U) (a : K) :
 end
 ```
 
-In the example above, it is important to understand that `Submodule K V` is the type of `K`-linear subspaces of `V`, rather than a predicate `IsSubmodule U` where `U` is an element of `Set V`. `Submodule K V` is endowed with a coercion to `Set V` and a membership predicate on `V`. See #cross-link("/chapters/c08-hierarchies/s03-subobjects.typ")[section hierarchies subobjects] for an explanation of how and why this is done.
+In the example above, it is important to understand that `Submodule K V` is the type of `K`-linear subspaces of `V`, rather than a predicate `IsSubmodule U` where `U` is an element of `Set V`. `Submodule K V` is endowed with a coercion to `Set V` and a membership predicate on `V`. See #cross-link("/chapters/c08-hierarchies.typ")[section hierarchies subobjects] for an explanation of how and why this is done.
 
 Of course, two subspaces are the same if and only if they have the same elements. This fact is registered for use with the `ext` tactic, which can be used to prove two subspaces are equal in the same way it is used to prove that two sets are equal.
 

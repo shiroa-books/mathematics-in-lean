@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "2.2. Proving Identities in Algebraic Structures")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 2.2. Proving Identities in Algebraic Structures
 
 Mathematically, a ring consists of a collection of objects, $R$, operations $+$ $times$, and constants $0$ and $1$, and an operation $x |-> -x$ such that:
 

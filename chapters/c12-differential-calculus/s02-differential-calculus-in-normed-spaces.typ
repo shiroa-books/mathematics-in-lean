@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "12.2. Differential Calculus in Normed Spaces")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 12.2. Differential Calculus in Normed Spaces
 
 = Normed spaces <normed-spaces>
 

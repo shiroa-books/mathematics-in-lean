@@ -1,9 +1,10 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "10.1. Vector spaces and linear maps")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 10.1. Vector spaces and linear maps
 
 = Vector spaces <vector-spaces>
 
-We will start directly abstract linear algebra, taking place in a vector space over any field. However you can find information about matrices in #cross-link("/chapters/c10-linear-algebra/s04-bases.typ")[Section %s] which does not logically depend on this abstract theory. Mathlib actually deals with a more general version of linear algebra involving the word module, but for now we will pretend this is only an eccentric spelling habit.
+We will start directly abstract linear algebra, taking place in a vector space over any field. However you can find information about matrices in #cross-link("/chapters/c10-linear-algebra.typ")[Section %s] which does not logically depend on this abstract theory. Mathlib actually deals with a more general version of linear algebra involving the word module, but for now we will pretend this is only an eccentric spelling habit.
 
 The way to say “let $K$ be a field and let $V$ be a vector space over $K$” (and make them implicit arguments to later results) is:
 

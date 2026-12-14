@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "11.3. Topological spaces")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 11.3. Topological spaces
 
 = Fundamentals <fundamentals>
 

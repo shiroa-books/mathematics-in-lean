@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "2.4. More examples using apply and rw")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 2.4. More examples using apply and rw
 
 The `min` function on the real numbers is uniquely characterized by the following three facts:
 
@@ -46,7 +47,7 @@ example : min a b = min b a := by
   apply h
 ```
 
-We will say more about the universal quantifier in #cross-link("/chapters/c03-logic/s01-implication-and-the-universal-quantifier.typ")[implication and the universal quantifier], but suffice it to say here that the hypothesis `h` says that the desired inequality holds for any `x` and `y`, and the `intro` tactic introduces an arbitrary `x` and `y` to establish the conclusion. The first `apply` after `le_antisymm` implicitly uses `h a b`, whereas the second one uses `h b a`.
+We will say more about the universal quantifier in #cross-link("/chapters/c03-logic.typ")[implication and the universal quantifier], but suffice it to say here that the hypothesis `h` says that the desired inequality holds for any `x` and `y`, and the `intro` tactic introduces an arbitrary `x` and `y` to establish the conclusion. The first `apply` after `le_antisymm` implicitly uses `h a b`, whereas the second one uses `h b a`.
 
 Another solution is to use the `repeat` tactic, which applies a tactic (or a block) as many times as it can.
 
@@ -70,7 +71,7 @@ example : min (min a b) c = min a (min b c) := by
 
 Of course, you are welcome to prove the associativity of `max` as well.
 
-It is an interesting fact that `min` distributes over `max` the way that multiplication distributes over addition, and vice-versa. In other words, on the real numbers, we have the identity `min a (max b c) = max (min a b) (min a c)` as well as the corresponding version with `max` and `min` switched. But in the next section we will see that this does _not_ follow from the transitivity and reflexivity of `≤` and the characterizing properties of `min` and `max` enumerated above. We need to use the fact that `≤` on the real numbers is a _total order_, which is to say, it satisfies `∀ x y, x ≤ y ∨ y ≤ x`. Here the disjunction symbol, `∨`, represents "or". In the first case, we have `min x y = x`, and in the second case, we have `min x y = y`. We will learn how to reason by cases in #cross-link("/chapters/c03-logic/s05-disjunction.typ")[disjunction], but for now we will stick to examples that don't require the case split.
+It is an interesting fact that `min` distributes over `max` the way that multiplication distributes over addition, and vice-versa. In other words, on the real numbers, we have the identity `min a (max b c) = max (min a b) (min a c)` as well as the corresponding version with `max` and `min` switched. But in the next section we will see that this does _not_ follow from the transitivity and reflexivity of `≤` and the characterizing properties of `min` and `max` enumerated above. We need to use the fact that `≤` on the real numbers is a _total order_, which is to say, it satisfies `∀ x y, x ≤ y ∨ y ≤ x`. Here the disjunction symbol, `∨`, represents "or". In the first case, we have `min x y = x`, and in the second case, we have `min x y = y`. We will learn how to reason by cases in #cross-link("/chapters/c03-logic.typ")[disjunction], but for now we will stick to examples that don't require the case split.
 
 Here is one such example:
 

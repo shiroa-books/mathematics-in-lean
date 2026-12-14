@@ -8,3 +8,7 @@ Lean's foundation is based instead on the primitive notion of a _type_, and it i
 Conceptually, you can think of a type as just a set of objects. Requiring every object to have a type has some advantages. For example, it makes it possible to overload notation like `+`, and it sometimes makes input less verbose because Lean can infer a lot of information from an object's type. The type system also enables Lean to flag errors when you apply a function to the wrong number of arguments, or apply a function to arguments of the wrong type.
 
 Lean's library does define elementary set-theoretic notions. In contrast to set theory, in Lean a set is always a set of objects of some type, such as a set of natural numbers or a set of functions from real numbers to real numbers. The distinction between types and sets takes some getting used to, but this chapter will take you through the essentials.
+
+#include "c04-sets-and-functions/s01-sets.typ"
+#include "c04-sets-and-functions/s02-functions.typ"
+#include "c04-sets-and-functions/s03-the-schroeder-bernstein-theorem.typ"

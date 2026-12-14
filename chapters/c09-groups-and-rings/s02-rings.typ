@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "9.2. Rings")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 9.2. Rings
 
 = Rings, their units, morphisms and subrings <rings-their-units-morphisms-and-subrings>
 

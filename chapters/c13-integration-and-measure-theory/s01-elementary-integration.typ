@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "13.1. Elementary Integration")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 13.1. Elementary Integration
 
 We first focus on integration of functions on finite intervals in `ℝ`. We can integrate elementary functions.
 

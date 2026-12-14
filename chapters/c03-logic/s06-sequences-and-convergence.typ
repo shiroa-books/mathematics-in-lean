@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "3.6. Sequences and Convergence")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 3.6. Sequences and Convergence
 
 We now have enough skills at our disposal to do some real mathematics. In Lean, we can represent a sequence $s_0, s_1, s_2, dots.h$ of real numbers as a function `s : ℕ → ℝ`. Such a sequence is said to _converge_ to a number $a$ if for every $epsilon > 0$ there is a point beyond which the sequence remains within $epsilon$ of $a$, that is, there is a number $N$ such that for every $n >= N$, $| s_n - a | < epsilon$. In Lean, we can render this as follows:
 
@@ -156,4 +157,4 @@ def ConvergesTo' (s : α → ℝ) (a : ℝ) :=
   ∀ ε > 0, ∃ N, ∀ n ≥ N, |s n - a| < ε
 ```
 
-In #cross-link("/chapters/c11-topology/s01-filters.typ")[filters], we will see that Mathlib has mechanisms for dealing with convergence in vastly more general terms, not only abstracting away particular features of the domain and codomain, but also abstracting over different types of convergence.
+In #cross-link("/chapters/c11-topology.typ")[filters], we will see that Mathlib has mechanisms for dealing with convergence in vastly more general terms, not only abstracting away particular features of the domain and codomain, but also abstracting over different types of convergence.

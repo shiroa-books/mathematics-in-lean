@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "10.3. Endomorphisms")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 10.3. Endomorphisms
 
 An important special case of linear maps are endomorphisms: linear maps from a vector space to itself. They are interesting because they form a `K`-algebra. In particular we can evaluate polynomials with coefficients in `K` on them, and they can have eigenvalues and eigenvectors.
 

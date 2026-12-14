@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "8.1. Basics")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 8.1. Basics
 
 At the very bottom of all hierarchies in Lean, we find data-carrying classes. The following class records that the given type `α` is endowed with a distinguished element called `one`. At this stage, it has no property at all.
 
@@ -35,7 +36,7 @@ Another remark is that all this will work only when Lean knows what is `α`. In 
 example (α : Type) [One₁ α] := (One₁.one : α)
 ```
 
-You may have already encountered that issue when playing with limits of sequences in #cross-link("/chapters/c03-logic/s06-sequences-and-convergence.typ")[sequences and convergence] if you tried to state for instance that `0 < 1` without telling Lean whether you meant this inequality to be about natural numbers or real numbers.
+You may have already encountered that issue when playing with limits of sequences in #cross-link("/chapters/c03-logic.typ")[sequences and convergence] if you tried to state for instance that `0 < 1` without telling Lean whether you meant this inequality to be about natural numbers or real numbers.
 
 Our next task is to assign a notation to `One₁.one`. Since we don't want collisions with the builtin notation for `1`, we will use `𝟙`. This is achieved by the following command where the first line tells Lean to use the documentation of `One₁.one` as documentation for the symbol `𝟙`.
 

@@ -1,7 +1,8 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "2.5. Proving Facts about Algebraic Structures")
+#import "/book.typ": cross-link, lean-output, example-file, callout
 
-In #cross-link("/chapters/c02-basics/s02-proving-identities-in-algebraic-structures.typ")[proving identities in algebraic structures], we saw that many common identities governing the real numbers hold in more general classes of algebraic structures, such as commutative rings. We can use any axioms we want to describe an algebraic structure, not just equations. For example, a _partial order_ consists of a set with a binary relation that is reflexive, transitive, and antisymmetric. like `≤` on the real numbers. Lean knows about partial orders:
+= 2.5. Proving Facts about Algebraic Structures
+
+In #cross-link("/chapters/c02-basics.typ")[proving identities in algebraic structures], we saw that many common identities governing the real numbers hold in more general classes of algebraic structures, such as commutative rings. We can use any axioms we want to describe an algebraic structure, not just equations. For example, a _partial order_ consists of a set with a binary relation that is reflexive, transitive, and antisymmetric. like `≤` on the real numbers. Lean knows about partial orders:
 
 ```lean
 variable {α : Type*} [PartialOrder α]

@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "3.5. Disjunction")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 3.5. Disjunction
 
 The canonical way to prove a disjunction `A ∨ B` is to prove `A` or to prove `B`. The `left` tactic chooses `A`, and the `right` tactic chooses `B`.
 

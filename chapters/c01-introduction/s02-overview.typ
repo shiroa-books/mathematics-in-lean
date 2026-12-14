@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "1.2. Overview")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 1.2. Overview
 
 Put simply, Lean is a tool for building complex expressions in a formal language known as _dependent type theory_.
 

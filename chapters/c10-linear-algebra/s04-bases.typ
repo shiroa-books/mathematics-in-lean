@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "10.4. Matrices, bases and dimension")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 10.4. Matrices, bases and dimension
 
 = Matrices <matrices>
 

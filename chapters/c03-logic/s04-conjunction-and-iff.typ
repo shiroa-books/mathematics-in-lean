@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "3.4. Conjunction and Iff")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 3.4. Conjunction and Iff
 
 You have already seen that the conjunction symbol, `∧`, is used to express "and." The `constructor` tactic allows you to prove a statement of the form `A ∧ B` by proving `A` and then proving `B`.
 

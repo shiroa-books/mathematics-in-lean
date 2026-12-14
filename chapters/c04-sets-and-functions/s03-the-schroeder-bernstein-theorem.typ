@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "4.3. The Schröder-Bernstein Theorem")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 4.3. The Schröder-Bernstein Theorem
 
 We close this chapter with an elementary but nontrivial theorem of set theory. Let $alpha$ and $beta$ be sets. (In our formalization, they will actually be types.) Suppose $f : alpha → beta$ and $g : beta → alpha$ are both injective. Intuitively, this means that $alpha$ is no bigger than $beta$ and vice-versa. If $alpha$ and $beta$ are finite, this implies that they have the same cardinality, which is equivalent to saying that there is a bijection between them. In the nineteenth century, Cantor stated that same result holds even in the case where $alpha$ and $beta$ are infinite. This was eventually established by Dedekind, Schröder, and Bernstein independently.
 

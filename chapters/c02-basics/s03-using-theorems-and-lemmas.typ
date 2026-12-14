@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "2.3. Using Theorems and Lemmas")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 2.3. Using Theorems and Lemmas
 
 Rewriting is great for proving equations, but what about other sorts of theorems? For example, how can we prove an inequality, like the fact that $a + e^b <= a + e^c$ holds whenever $b <= c$? We have already seen that theorems can be applied to arguments and hypotheses, and that the `apply` and `exact` tactics can be used to solve goals. In this section, we will make good use of these tools.
 
@@ -10,7 +11,7 @@ Consider the library theorems `le_refl` and `le_trans`:
 #check (le_trans : a ≤ b → b ≤ c → a ≤ c)
 ```
 
-As we explain in more detail in #cross-link("/chapters/c03-logic/s01-implication-and-the-universal-quantifier.typ")[implication and the universal quantifier], the implicit parentheses in the statement of `le_trans` associate to the right, so it should be interpreted as `a ≤ b → (b ≤ c → a ≤ c)`. The library designers have set the arguments `a`, `b` and `c` to `le_trans` implicit, so that Lean will _not_ let you provide them explicitly (unless you really insist, as we will discuss later). Rather, it expects to infer them from the context in which they are used. For example, when hypotheses `h : a ≤ b` and `h' : b ≤ c` are in the context, all the following work:
+As we explain in more detail in #cross-link("/chapters/c03-logic.typ")[implication and the universal quantifier], the implicit parentheses in the statement of `le_trans` associate to the right, so it should be interpreted as `a ≤ b → (b ≤ c → a ≤ c)`. The library designers have set the arguments `a`, `b` and `c` to `le_trans` implicit, so that Lean will _not_ let you provide them explicitly (unless you really insist, as we will discuss later). Rather, it expects to infer them from the context in which they are used. For example, when hypotheses `h : a ≤ b` and `h' : b ≤ c` are in the context, all the following work:
 
 ```lean
 variable (h : a ≤ b) (h' : b ≤ c)
@@ -189,7 +190,7 @@ example : 2*a*b ≤ a^2 + b^2 := by
   linarith
 ```
 
-How nice! We challenge you to use these ideas to prove the following theorem. You can use the theorem `abs_le'.mpr`. You will also need the `constructor` tactic to split a conjunction into two goals; see #cross-link("/chapters/c03-logic/s04-conjunction-and-iff.typ")[conjunction and biimplication].
+How nice! We challenge you to use these ideas to prove the following theorem. You can use the theorem `abs_le'.mpr`. You will also need the `constructor` tactic to split a conjunction into two goals; see #cross-link("/chapters/c03-logic.typ")[conjunction and biimplication].
 
 ```lean
 example : |a*b| ≤ (a^2 + b^2)/2 := by

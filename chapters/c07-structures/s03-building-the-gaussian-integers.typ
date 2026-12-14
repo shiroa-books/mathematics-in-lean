@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "7.3. Building the Gaussian Integers")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 7.3. Building the Gaussian Integers
 
 We will now illustrate the use of the algebraic hierarchy in Lean by building an important mathematical object, the _Gaussian integers_, and showing that it is a Euclidean domain. In other words, according to the terminology we have been using, we will define the Gaussian integers and show that they are an instance of the Euclidean domain structure.
 
@@ -38,7 +39,7 @@ instance : Mul GaussInt :=
   ⟨fun x y ↦ ⟨x.re * y.re - x.im * y.im, x.re * y.im + x.im * y.re⟩⟩
 ```
 
-As noted in #cross-link("/chapters/c07-structures/s01-structures.typ")[section structures], it is a good idea to put all the definitions related to a data type in a namespace with the same name. Thus in the Lean files associated with this chapter, these definitions are made in the `GaussInt` namespace.
+As noted in #cross-link("/chapters/c07-structures.typ")[section structures], it is a good idea to put all the definitions related to a data type in a namespace with the same name. Thus in the Lean files associated with this chapter, these definitions are made in the `GaussInt` namespace.
 
 Notice that here we are defining the interpretations of the notation `0`, `1`, `+`, `-`, and `*` directly, rather than naming them `GaussInt.zero` and the like and assigning the notation to those. It is often useful to have an explicit name for the definitions, for example, to use with `simp` and `rw`.
 

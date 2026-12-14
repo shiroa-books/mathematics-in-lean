@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "5.1. Irrational Roots")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 5.1. Irrational Roots
 
 Let's start with a fact known to the ancient Greeks, namely, that the square root of 2 is irrational. If we suppose otherwise, we can write $sqrt(2) = a / b$ as a fraction in lowest terms. Squaring both sides yields $a^2 = 2 b^2$, which implies that $a$ is even. If we write $a = 2c$, then we get $4c^2 = 2 b^2$ and hence $b^2 = 2 c^2$. This implies that $b$ is also even, contradicting the fact that we have assumed that $a / b$ has been reduced to lowest terms.
 
@@ -20,7 +21,7 @@ example : Nat.Coprime 12 7 := by norm_num
 example : Nat.gcd 12 8 = 4 := by norm_num
 ```
 
-We have already encountered the `gcd` function in #cross-link("/chapters/c02-basics/s04-more-on-order-and-divisibility.typ")[more on order and divisibility]. There is also a version of `gcd` for the integers; we will return to a discussion of the relationship between different number systems below. There are even a generic `gcd` function and generic notions of `Prime` and `Coprime` that make sense in general classes of algebraic structures. We will come to understand how Lean manages this generality in the next chapter. In the meanwhile, in this section, we will restrict attention to the natural numbers.
+We have already encountered the `gcd` function in #cross-link("/chapters/c02-basics.typ")[more on order and divisibility]. There is also a version of `gcd` for the integers; we will return to a discussion of the relationship between different number systems below. There are even a generic `gcd` function and generic notions of `Prime` and `Coprime` that make sense in general classes of algebraic structures. We will come to understand how Lean manages this generality in the next chapter. In the meanwhile, in this section, we will restrict attention to the natural numbers.
 
 We also need the notion of a prime number, `Nat.Prime`. The theorem `Nat.prime_def_lt` provides one familiar characterization, and `Nat.Prime.eq_one_or_self_of_dvd` provides another.
 

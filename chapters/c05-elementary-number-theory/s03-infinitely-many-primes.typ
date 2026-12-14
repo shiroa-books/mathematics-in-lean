@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "5.3. Infinitely Many Primes")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 5.3. Infinitely Many Primes
 
 Let us continue our exploration of induction and recursion with another mathematical standard: a proof that there are infinitely many primes. One way to formulate this is as the statement that for every natural number $n$, there is a prime number greater than $n$. To prove this, let $p$ be any prime factor of $n! + 1$. If $p$ is less than or equal to $n$, it divides $n!$. Since it also divides $n! + 1$, it divides 1, a contradiction. Hence $p$ is greater than $n$.
 

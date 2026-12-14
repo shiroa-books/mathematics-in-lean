@@ -1,9 +1,10 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "6.1. Finsets and Fintypes")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 6.1. Finsets and Fintypes
 
 Dealing with finite sets and types in Mathlib can be confusing, because the library offers multiple ways of handling them. In this section we will discuss the most common ones.
 
-We have already come across the type `Finset` in #cross-link("/chapters/c05-elementary-number-theory/s02-induction-and-recursion.typ")[section induction and recursion] and #cross-link("/chapters/c05-elementary-number-theory/s03-infinitely-many-primes.typ")[section infinitely many primes]. As the name suggests, an element of type `Finset α` is a finite set of elements of type `α`. We will call these "finsets." The `Finset` data type is designed to have a computational interpretation, and many basic operations on `Finset α` assume that `α` has decidable equality, which guarantees that there is an algorithm for testing whether `a : α` is an element of a finset `s`.
+We have already come across the type `Finset` in #cross-link("/chapters/c05-elementary-number-theory.typ")[section induction and recursion] and #cross-link("/chapters/c05-elementary-number-theory.typ")[section infinitely many primes]. As the name suggests, an element of type `Finset α` is a finite set of elements of type `α`. We will call these "finsets." The `Finset` data type is designed to have a computational interpretation, and many basic operations on `Finset α` assume that `α` has decidable equality, which guarantees that there is an algorithm for testing whether `a : α` is an element of a finset `s`.
 
 ```lean
 section

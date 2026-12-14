@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "6.2. Counting Arguments")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 6.2. Counting Arguments
 
 The art of counting things is a central part of combinatorics. Mathlib contains several basic identities for counting elements of finsets:
 

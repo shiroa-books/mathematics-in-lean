@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "4.2. Functions")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 4.2. Functions
 
 If `f : α → β` is a function and `p` is a set of elements of type `β`, the library defines `preimage f p`, written `f ⁻¹' p`, to be `{x | f x ∈ p}`. The expression `x ∈ f ⁻¹' p` reduces to `f x ∈ p`. This is often convenient, as in the following example:
 
@@ -17,7 +18,7 @@ example : f ⁻¹' (u ∩ v) = f ⁻¹' u ∩ f ⁻¹' v := by
   rfl
 ```
 
-If `s` is a set of elements of type `α`, the library also defines `image f s`, written `f '' s`, to be `{y | ∃ x, x ∈ s ∧ f x = y}`. So a hypothesis `y ∈ f '' s` decomposes to a triple `⟨x, xs, xeq⟩` with `x : α` satisfying the hypotheses `xs : x ∈ s` and `xeq : f x = y`. The `rfl` tag in the `rintro` tactic (see #cross-link("/chapters/c03-logic/s02-the-existential-quantifier.typ")[the existential quantifier]) was made precisely for this sort of situation.
+If `s` is a set of elements of type `α`, the library also defines `image f s`, written `f '' s`, to be `{y | ∃ x, x ∈ s ∧ f x = y}`. So a hypothesis `y ∈ f '' s` decomposes to a triple `⟨x, xs, xeq⟩` with `x : α` satisfying the hypotheses `xs : x ∈ s` and `xeq : f x = y`. The `rfl` tag in the `rintro` tactic (see #cross-link("/chapters/c03-logic.typ")[the existential quantifier]) was made precisely for this sort of situation.
 
 ```lean
 example : f '' (s ∪ t) = f '' s ∪ f '' t := by

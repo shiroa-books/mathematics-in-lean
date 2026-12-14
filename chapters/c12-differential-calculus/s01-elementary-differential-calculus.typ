@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "12.1. Elementary Differential Calculus")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 12.1. Elementary Differential Calculus
 
 Let `f` be a function from the reals to the reals. There is a difference between talking about the derivative of `f` at a single point and talking about the derivative function. In Mathlib, the first notion is represented as follows.
 

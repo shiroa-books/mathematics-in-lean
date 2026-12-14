@@ -1,5 +1,6 @@
-#import "/book.typ": book-page, cross-link, lean-output, example-file, callout
-#show: book-page.with(title: "7.2. Algebraic Structures")
+#import "/book.typ": cross-link, lean-output, example-file, callout
+
+= 7.2. Algebraic Structures
 
 To clarify what we mean by the phrase _algebraic structure_, it will help to consider some examples.
 
@@ -32,7 +33,7 @@ Finally, it is important to keep in mind that mathematics allows us to use funct
 
 When dealing with elements of a type that has an algebraic structure associated with it, a proof assistant needs to recognize the structure and find the relevant definitions, theorems, and notation. All this should sound like a lot of work, and it is. But Lean uses a small collection of fundamental mechanisms to carry out these tasks. The goal of this section is to explain these mechanisms and show you how to use them.
 
-The first ingredient is almost too obvious to mention: formally speaking, algebraic structures are structures in the sense of #cross-link("/chapters/c07-structures/s01-structures.typ")[section structures]. An algebraic structure is a specification of a bundle of data satisfying some axiomatic hypotheses, and we saw in #cross-link("/chapters/c07-structures/s01-structures.typ")[section structures] that this is exactly what the `structure` command is designed to accommodate. It's a marriage made in heaven!
+The first ingredient is almost too obvious to mention: formally speaking, algebraic structures are structures in the sense of #cross-link("/chapters/c07-structures.typ")[section structures]. An algebraic structure is a specification of a bundle of data satisfying some axiomatic hypotheses, and we saw in #cross-link("/chapters/c07-structures.typ")[section structures] that this is exactly what the `structure` command is designed to accommodate. It's a marriage made in heaven!
 
 Given a data type `α`, we can define a group structure on `α` as follows.
 
@@ -47,7 +48,7 @@ structure Group₁ (α : Type*) where
   inv_mul_cancel : ∀ x : α, mul (inv x) x = one
 ```
 
-Notice that the type `α` is a _parameter_ in the definition of `Group₁`. So you should think of an object `struc : Group₁ α` as being a group structure on `α`. We saw in #cross-link("/chapters/c02-basics/s02-proving-identities-in-algebraic-structures.typ")[proving identities in algebraic structures] that the counterpart `mul_inv_cancel` to `inv_mul_cancel` follows from the other group axioms, so there is no need to add it to the definition.
+Notice that the type `α` is a _parameter_ in the definition of `Group₁`. So you should think of an object `struc : Group₁ α` as being a group structure on `α`. We saw in #cross-link("/chapters/c02-basics.typ")[proving identities in algebraic structures] that the counterpart `mul_inv_cancel` to `inv_mul_cancel` follows from the other group axioms, so there is no need to add it to the definition.
 
 This definition of a group is similar to the definition of `Group` in Mathlib, and we have chosen the name `Group₁` to distinguish our version. If you write `#check Group` and ctrl-click on the definition, you will see that the Mathlib version of `Group` is defined to extend another structure; we will explain how to do that later. If you type `#print Group` you will also see that the Mathlib version of `Group` has a number of extra fields. For reasons we will explain later, sometimes it is useful to add redundant information to a structure, so that there are additional fields for objects and functions that can be defined from the core data. Don't worry about that for now. Rest assured that our simplified version `Group₁` is morally the same as the definition of a group that Mathlib uses.
 
@@ -119,7 +120,7 @@ In fact, Mathlib defines exactly this `Group` structure on `Equiv.Perm α` in th
 
 In ordinary mathematics, we generally think of notation as independent of structure. For example, we can consider groups $(G_1, dot , 1, dot ^{-1})$, $(G_2, circle.tiny , e, i( dot ))$, and $(G_3, +, 0, -)$. In the first case, we write the binary operation as $dot$, the identity as $1$, and the inverse function as $x |-> x^{-1}$. In the second and third cases, we use the notational alternatives shown. When we formalize the notion of a group in Lean, however, the notation is more tightly linked to the structure. In Lean, the components of any `Group` are named `mul`, `one`, and `inv`, and in a moment we will see how multiplicative notation is set up to refer to them. If we want to use additive notation, we instead use an isomorphic structure `AddGroup` (the structure underlying additive groups). Its components are named `add`, `zero`, and `neg`, and the associated notation is what you would expect it to be.
 
-Recall the type `Point` that we defined in #cross-link("/chapters/c07-structures/s01-structures.typ")[section structures], and the addition function that we defined there. These definitions are reproduced in the examples file that accompanies this section. As an exercise, define an `AddGroup₁` structure that is similar to the `Group₁` structure we defined above, except that it uses the additive naming scheme just described. Define negation and a zero on the `Point` data type, and define the `AddGroup₁` structure on `Point`.
+Recall the type `Point` that we defined in #cross-link("/chapters/c07-structures.typ")[section structures], and the addition function that we defined there. These definitions are reproduced in the examples file that accompanies this section. As an exercise, define an `AddGroup₁` structure that is similar to the `Group₁` structure we defined above, except that it uses the additive naming scheme just described. Define negation and a zero on the `Point` data type, and define the `AddGroup₁` structure on `Point`.
 
 ```lean
 structure AddGroup₁ (α : Type*) where
